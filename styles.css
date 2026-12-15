@@ -120,3 +120,10 @@ textarea{min-height:110px;resize:vertical}
 .foot .brand{font-size:30px}
 .fine{flex:1 1 100%;border-top:1px solid var(--soft);padding-top:18px;font-size:15px}
 @media (max-width:640px){.sec{padding:64px 0}.show{padding-left:28px}.price,.step .num{font-size:96px}}
+
+.feats{grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.grid,.steps{grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr))}
+.plans{grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr))}
+.show{padding:0 0 96px 44px}
+.chips{padding:20px 26px 20px 152px;min-height:104px;align-content:flex-start}
+@media (max-width:640px){.show{padding:0 0 16px}.phone{display:none}.chips{padding:20px 26px;min-height:0}.plan{padding:28px}.form{padding:22px}}
