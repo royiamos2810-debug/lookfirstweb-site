@@ -1,0 +1,26 @@
+body{font-size:20px}
+.eyebrow{letter-spacing:0;text-transform:none;font-size:18px}
+.tag{letter-spacing:0;text-transform:none;right:auto;left:14px}
+.skip{left:auto;right:-999px}.skip:focus{left:auto;right:8px}
+.ticks li::before{margin-right:0;margin-left:8px}
+.show{padding:0 44px 96px 0}
+.win{box-shadow:-16px 16px 0 var(--ink)}
+.bar span{margin-left:0;margin-right:6px;text-align:right}
+.phone{left:auto;right:0}
+.chips{padding:20px 152px 20px 26px}
+.strip .row>div{border-left:0;padding-left:0;border-right:3px solid var(--sun);padding-right:16px}
+.feat{padding:28px 0 28px 28px}
+.plan ul{padding-left:0;padding-right:22px}
+.plan.best{box-shadow:0 0 0 4px var(--sun)}
+.care{border:2px solid var(--ink);border-radius:3px;padding:28px 36px;display:flex;flex-wrap:wrap;gap:12px 36px;align-items:baseline;margin-bottom:24px}
+.care .price{font-size:72px}
+.care p{flex:1 1 360px;font-size:19px;color:var(--soft)}
+.note2{font-size:19px;color:var(--soft);margin-bottom:32px}
+.compare{width:100%;border-collapse:collapse;font-size:19px;margin-bottom:12px}
+.compare th,.compare td{text-align:right;padding:14px 12px;border-bottom:1px solid var(--line)}
+.compare th{font-weight:700;border-bottom:2px solid var(--ink)}
+.compare td.us{font-weight:700;color:var(--sea)}
+.tblwrap{overflow-x:auto}
+.ltr{direction:ltr;unicode-bidi:isolate}
+@media (max-width:640px){.show{padding:0 0 16px}.chips{padding:20px 26px}}
+.cap{text-align:right;padding-bottom:12px}
