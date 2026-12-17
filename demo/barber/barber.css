@@ -40,6 +40,12 @@ p{margin:0}
 .pole::before{content:'';position:absolute;inset:0 0 -130px 0;background:repeating-linear-gradient(135deg,#B8322C 0 22px,#F6EFE2 22px 44px,#27457A 44px 66px,#F6EFE2 66px 88px);animation:spin 3.4s linear infinite}
 .pole::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(255,255,255,.28) 32%,rgba(0,0,0,0) 56%,rgba(0,0,0,.55))}
 @keyframes spin{to{transform:translateY(-124.45px)}}
+.hs .in{grid-template-columns:1fr}
+.sw{order:-1;width:168px;margin:0 auto}
+.seal{display:block;width:100%;height:auto;filter:drop-shadow(0 0 30px rgba(201,164,106,.25))}
+.seal .rt,.seal .rs{transform-origin:200px 200px;animation:turn 70s linear infinite}
+.seal .rs{animation-duration:18s;animation-direction:reverse}
+@keyframes turn{to{transform:rotate(360deg)}}
 section{padding:56px 20px;scroll-margin-top:60px}
 .alt{background:var(--k2);border-block:1px solid var(--ln)}
 h2{font:400 clamp(30px,4.6vw,46px)/1.1 var(--d);margin:0 0 24px}
@@ -102,5 +108,5 @@ footer a{color:var(--c);margin-inline-start:14px}
 .ed button{margin-top:12px;width:100%;font:inherit;font-weight:700;padding:11px;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer}
 .ed :focus-visible{outline-color:#111}
 @media(min-width:700px){.menu{grid-template-columns:repeat(2,1fr)}}
-@media(min-width:860px){body{padding-bottom:0}.mn{display:flex}.hd{padding:12px max(28px,calc(50% - 560px))}.hr{padding:68px 28px 82px}.hr .in{gap:60px}.pw{margin-inline-end:70px}section{padding:84px 28px}.frames{grid-template-columns:repeat(4,1fr)}.igw{grid-template-columns:1fr minmax(0,540px);gap:56px}.cols{grid-template-columns:1.1fr 1fr 1fr;gap:48px}.dock{display:none}}
-@media(prefers-reduced-motion:reduce){.pole::before{animation:none}}
+@media(min-width:860px){body{padding-bottom:0}.mn{display:flex}.hd{padding:12px max(28px,calc(50% - 560px))}.hr{padding:68px 28px 82px}.hr .in{gap:60px}.pw{margin-inline-end:70px}.hs .in{grid-template-columns:minmax(0,1fr) auto;align-items:center}.sw{order:0;width:clamp(260px,30vw,390px);margin:0;margin-inline-end:10px}section{padding:84px 28px}.frames{grid-template-columns:repeat(4,1fr)}.igw{grid-template-columns:1fr minmax(0,540px);gap:56px}.cols{grid-template-columns:1.1fr 1fr 1fr;gap:48px}.dock{display:none}}
+@media(prefers-reduced-motion:reduce){.pole::before,.seal .rt,.seal .rs{animation:none}}
