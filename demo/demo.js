@@ -16,6 +16,7 @@ barber:{k:'Barbershop',n:'Your Barbershop',h:'Sharp cuts. No waiting around.',s:
 cafe:{k:'Café',n:'Your Café',h:'Fresh coffee and warm pastry, every morning',s:'Our menu and the way to us, in two taps.',v:['Espresso','Pastry','Breakfast','Salads','Sandwiches','Takeaway']},
 trade:{k:'Home services',n:'Your Company',h:'Fixed fast, and done right',s:'Call, pick a time, and we come to you.',v:['Installations','Repairs','Maintenance','A/C','Electrical','Plumbing']}}};
 var o=dec(location.hash.slice(1));
+if(o.t==='barber'){location.replace('/demo/barber/'+location.search+location.hash);return}
 function draw(){
 var l=o.l==='en'?'en':'he',T=L[l],t=D[l][o.t]?o.t:'trade',P=D[l][t],n=cut(o.n,60)||P.n,ph=cut(o.p,24),tel=ph.replace(/[^+\d]/g,''),
 w=cut(o.w,16).replace(/\D/g,'')||(/^05\d{8}$/.test(tel)?'972'+tel.slice(1):''),city=cut(o.c,40),addr=cut(o.a,90),hours=String(o.h||'').trim().slice(0,200),
