@@ -73,6 +73,23 @@ h2:focus{outline:none}
 .cta h2{font-size:clamp(40px,8vw,84px);color:var(--g);margin-bottom:10px}
 .cta p{color:var(--m);font-size:20px;margin-bottom:26px}
 .cta .ac{justify-content:center}
+.bkf{max-width:700px;margin:0 auto 30px;text-align:start;display:grid;gap:24px}
+.bkf fieldset{border:0;margin:0;padding:0;min-width:0}
+.bkf legend{font:400 22px/1.2 var(--d);padding:0;margin-bottom:12px}
+.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch.sl{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr))}
+.ch label{position:relative;display:block}
+.ch input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ch span{display:block;padding:11px 14px;border:1px solid #5B5042;border-radius:2px;text-align:center;font-weight:600;white-space:nowrap}
+.ch input:hover+span{border-color:var(--g)}
+.ch input:checked+span{background:var(--g);border-color:var(--g);color:#000}
+.ch input:focus-visible+span{outline:3px solid var(--c);outline-offset:3px}
+.cta .nx,.cta .note,.cta .alt2{font-size:16px;margin:0}
+.cta .alt2{margin-bottom:12px}
+.fld{display:grid;gap:8px;font-weight:600}
+.fld input{font:inherit;font-weight:400;width:100%;max-width:340px;padding:13px 14px;background:#000;color:var(--c);border:1px solid #5B5042;border-radius:2px}
+.cta .sum{min-height:1.6em;margin:0;font-size:18px;font-weight:700;color:var(--g)}
+.bkf .bt{justify-self:start}
 footer{padding:26px 20px 30px;text-align:center;font-size:14px;color:var(--m);border-top:1px solid var(--ln)}
 footer a{color:var(--c);margin-inline-start:14px}
 .dock{position:fixed;inset:auto 0 0 0;z-index:6;display:flex;gap:8px;padding:10px 12px;background:#000;border-top:1px solid var(--ln)}
