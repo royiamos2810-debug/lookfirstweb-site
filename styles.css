@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bellefair&family=Heebo:wght@300;400;500;700&family=Karantina:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bellefair&family=Heebo:wght@300;400;500;700&family=Karantina:wght@700&family=Suez+One&display=swap');
 :root{--g1:#0B0C0E;--ln:rgba(255,255,255,.13);--st:#9AA0A8;--sv:#C9CDD3;--w:#F5F6F8;--chrome:linear-gradient(180deg,#fff 12%,#CDD1D6 58%,#878D95);--d:Bellefair,'Times New Roman',serif;--t:Heebo,system-ui,sans-serif;--r:22px;--glass:linear-gradient(180deg,rgba(255,255,255,.075),rgba(255,255,255,.02))}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -95,7 +95,8 @@ strong{font-weight:500;color:var(--w)}
 .t-ew .n b{font-size:1.9em}
 .ms.m.t-ew strong{font-size:3.6em}
 .t-auto{--b:#101214;--f:#fff;--a:#E5383B;--af:#fff;--s:#1A1D21;--rd:.3em;--hw:700;--e:#F2C94C;--p:radial-gradient(circle at 50% 46%,transparent 0 27%,#E5383B 28% 31%,transparent 32%),repeating-linear-gradient(135deg,#F2C94C 0 6%,#101214 6% 12%) bottom/100% 15% no-repeat,#23272D}
-.t-barber{--b:#F3EEE6;--f:#1C1A17;--a:#1C1A17;--af:#F3EEE6;--s:#E5DDD0;--rd:0em;--hf:var(--d);--hw:400;--e:#8A3A2B;--p:repeating-linear-gradient(118deg,#B5382E 0 9%,#F3EEE6 9% 18%,#24406B 18% 27%,#F3EEE6 27% 36%)}
+.t-barber{--b:#000;--f:#F1E7D3;--a:#C9A46A;--af:#000;--s:#0F0E0C;--rd:.12em;--hf:'Suez One',var(--d);--hw:400;--e:#C9A46A;--p:linear-gradient(90deg,rgba(0,0,0,.5),rgba(255,255,255,.26) 32%,transparent 56%,rgba(0,0,0,.55)) 50%/20% 100% no-repeat,repeating-linear-gradient(135deg,#B8322C 0 6%,#F6EFE2 6% 12%,#27457A 12% 18%,#F6EFE2 18% 24%) 50%/20% 100% no-repeat,radial-gradient(60% 70% at 50% 45%,rgba(201,164,106,.24),transparent 72%),#0B0A08}
+.t-barber strong,.t-barber .n b{color:#C9A46A}
 .t-cafe{--b:#2A1D17;--f:#F6E9D8;--a:#E9A23B;--af:#2A1D17;--s:#3A2A22;--rd:1.2em;--hf:var(--d);--hw:400;--p:radial-gradient(circle at 50% 52%,#F6E9D8 0 9%,#B8773F 10% 27%,#F6E9D8 28% 33%,#5A3A26 34% 100%)}
 .t-trade{--b:#F7F9FC;--f:#0F2238;--a:#1F6FEB;--af:#fff;--s:#E6EDF6;--rd:.6em;--hw:700;--p:linear-gradient(rgba(255,255,255,.35) 2px,transparent 2px) 0 0/100% 16%,linear-gradient(90deg,rgba(255,255,255,.35) 2px,transparent 2px) 0 0/12% 100%,#1F6FEB}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:40px;list-style:none;margin:0 0 8px;padding:0}
