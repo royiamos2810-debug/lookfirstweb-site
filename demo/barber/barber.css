@@ -51,7 +51,7 @@ h2:focus{outline:none}
 .igw{display:grid;gap:26px;align-items:start}
 .igt p{color:var(--m);max-width:44ch;margin:0 0 20px}
 .igf{container-type:inline-size;width:100%;max-width:540px;background:#fff;border:1px solid var(--g)}
-.igf iframe{display:block;width:100%;height:560px;height:calc(206px + 66.7cqi);border:0}
+.igf iframe{display:block;width:100%;height:630px;height:calc(272px + 66.7cqi);border:0}
 .frames{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
 .frames li{aspect-ratio:4/5;display:grid;place-items:center;color:var(--m);font-size:15px;border:1px solid #5B5042;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(201,164,106,.08) 14px 15px)}
 .note{color:var(--m);margin-top:16px}
