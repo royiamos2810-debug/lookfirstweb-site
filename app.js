@@ -45,7 +45,7 @@ scr.setAttribute('aria-hidden','true');
 var pp=el('button','pp');pp.type='button';ctl.appendChild(pp);
 A.forEach(function(s,i){var b=el('button','tab',esc(s.l));b.type='button';b.addEventListener('click',function(){go(i)});ctl.appendChild(b);tabs.push(b)});
 function setPP(){pp.textContent=play?T.pause:T.play}
-function go(i){cur=i;prog=0;t0=performance.now();[scr,fon].forEach(function(c){if(c)[].forEach.call(c.children,function(n,j){n.classList.toggle('on',j===i)})});tabs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i);b.style.setProperty('--p',0)})}
+function go(i){cur=i;prog=0;t0=performance.now();if(fon)fon.classList.toggle('r',!(he||A[i].url));[scr,fon].forEach(function(c){if(c)[].forEach.call(c.children,function(n,j){n.classList.toggle('on',j===i)})});tabs.forEach(function(b,j){b.setAttribute('aria-pressed',j===i);b.style.setProperty('--p',0)})}
 pp.addEventListener('click',function(){play=!play;t0=performance.now()-prog*DUR;setPP()});
 function tick(n){if(play&&seen){prog=(n-t0)/DUR;if(prog>=1)go((cur+1)%A.length);else tabs[cur].style.setProperty('--p',prog.toFixed(3))}requestAnimationFrame(tick)}
 setPP();go(0);requestAnimationFrame(tick);
